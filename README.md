@@ -4,7 +4,7 @@ Data Science and Engineering master's student at Politecnico di Torino, with a b
 
 Recently I built a multilingual EU-law topic classifier, a fine-tuned XLM-R model that tags EU laws in five languages, with a confidence cut-off that sends uncertain cases to human review. Before that I published a paper on predictive maintenance with LSTMs at IKT 2024 (IEEE).
 
-## Machine learning and NLP
+## Machine learning
 
 * Multilingual EU-law topic classifier: multi-label classifier for 21 EUROVOC topics across five languages on about 65,000 laws. XLM-R fine-tuned with PyTorch and Hugging Face (0.79 micro-F1), benchmarked against TF-IDF + logistic regression and a local Mistral 7B, with bootstrap confidence intervals, calibration and drift analysis. Served with FastAPI and a Streamlit demo in Docker
 * [Predictive maintenance with LSTM and adaptive windowing](https://ieeexplore.ieee.org/abstract/document/10892744): BSc capstone and IEEE paper on predicting machine failures from logged events, using adaptive input windows
