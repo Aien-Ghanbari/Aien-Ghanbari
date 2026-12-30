@@ -22,7 +22,9 @@ Recently I built a multilingual EU-law topic classifier, a fine-tuned XLM-R mode
 * Sprout: planner for tasks, habits and goals, built with React and TypeScript for web and Android (Capacitor)
 
 ## Tools I use
+
 Python · SQL · TypeScript · MATLAB · PyTorch · Hugging Face · scikit-learn · OpenCV · FastAPI · Streamlit · Docker · Git · React · Tableau · Power BI
 
 ## Find me
+
 [aienghanbari.com](https://aienghanbari.com) · [LinkedIn](https://www.linkedin.com/in/aien-ghanbari-593b971ba)
